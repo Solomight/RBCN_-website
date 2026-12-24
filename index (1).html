@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Righteous Branch Christian Network (RBCN)</title>
+<meta name="description" content="Reaching the Lost. Raising Men. Outreaches and discipleship for Christ.">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{colors:{navy:'#0F1F3D',gold:'#C9A24B',ivory:'#F8F9FA',ink:'#222222',slate2:'#5A6270'},
+fontFamily:{head:['Cinzel','serif'],body:['Poppins','sans-serif']}}}}
+</script>
+<style type="text/tailwindcss">
+  html{scroll-behavior:smooth;color-scheme:light} section[id]{scroll-margin-top:4.5rem}
+  @layer components{
+    .wrap{@apply max-w-6xl mx-auto px-5}
+    .sec{@apply py-16 md:py-24}
+    .h2{@apply font-head font-bold text-3xl md:text-4xl text-navy}
+    .btn{@apply inline-block text-center rounded-sm px-6 py-3 font-medium transition hover:-translate-y-0.5}
+    .gold{@apply bg-gold text-navy hover:brightness-110}
+    .line{@apply border border-navy text-navy hover:bg-navy hover:text-white}
+    .field{@apply w-full border border-gray-300 rounded-sm px-4 py-3 bg-white focus:outline-none focus:ring-2 focus:ring-gold}
+  }
+  a:focus-visible,button:focus-visible{outline:3px solid #C9A24B;outline-offset:3px}
+  .reveal{transition:opacity .6s,transform .6s}.reveal.wait{opacity:0;transform:translateY(16px)}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}}
+</style>
+</head>
+<body class="font-body text-ink bg-ivory">
+
+<!-- NAVIGATION -->
+<header class="sticky top-0 z-50 bg-navy text-white">
+  <div class="wrap flex items-center justify-between h-[4.5rem]">
+    <a href="#home"><span class="font-head text-2xl font-bold text-gold">RBCN</span><span class="block text-[10px] text-gray-300">Righteous Branch Christian Network</span></a>
+    <nav id="menu" aria-label="Main" class="hidden lg:flex absolute lg:static top-full inset-x-0 bg-navy flex-col lg:flex-row gap-5 lg:gap-8 p-6 lg:p-0 text-sm">
+      <a href="#home" class="hover:text-gold">Home</a><a href="#mandate" class="hover:text-gold">Mandate</a><a href="#founder" class="hover:text-gold">Founder</a>
+      <a href="#sermons" class="hover:text-gold">Sermons</a><a href="#events" class="hover:text-gold">Events</a><a href="#connect" class="hover:text-gold">Connect</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#give" class="btn gold !px-4 !py-2 text-sm">Give / Partner</a>
+      <button id="toggle" class="lg:hidden text-2xl w-10 h-10" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- HERO (swap the photo URL below) -->
+<section id="home" class="relative bg-navy text-white bg-cover bg-center min-h-[85vh] flex items-center"
+ style="background-image:linear-gradient(90deg,rgba(15,31,61,.94),rgba(15,31,61,.55)),url('https://images.unsplash.com/photo-1438232992991-995b7058bbb3?w=1800&q=75')">
+  <div class="wrap w-full py-20">
+    <h1 class="font-head font-bold text-4xl sm:text-6xl lg:text-7xl leading-tight">Reaching the Lost.<br>Raising Men.</h1>
+    <div class="w-24 h-1 bg-gold my-6"></div>
+    <p class="italic text-lg md:text-xl max-w-xl text-gray-100">Transforming lives and nations through purposeful outreaches and intentional discipleship.</p>
+    <div class="mt-9 flex flex-col sm:flex-row gap-4">
+      <a href="#connect" data-purpose="Join Discipleship" class="btn gold">Join Discipleship</a>
+      <a href="#give" class="btn border border-white hover:bg-white hover:text-navy">Partner in Outreach</a>
+    </div>
+  </div>
+</section>
+
+<!-- DUAL MANDATE -->
+<section id="mandate" class="sec bg-white">
+  <div class="wrap">
+    <h2 class="h2 text-center mb-10">Our Dual Mandate</h2>
+    <div id="mandate-cards" class="grid md:grid-cols-2 gap-6"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="wrap reveal">
+    <h2 class="h2 mb-5">About the Ministry</h2>
+    <p class="max-w-3xl text-lg leading-relaxed">Righteous Branch Christian Network (RBCN) is a Christ-centered ministry committed to fulfilling the Great Commission. We exist to see souls saved, lives restored, and men and women grounded in the Word of God to reflect Christ in every sphere of life.</p>
+    <div class="grid md:grid-cols-2 gap-6 mt-10">
+      <div class="bg-white border-l-4 border-gold p-7"><h3 class="font-head font-bold text-xl text-navy mb-2">Vision</h3><p class="text-slate2">To raise a generation of grounded disciples actively reaching the lost and transforming communities for Christ.</p></div>
+      <div class="bg-white border-l-4 border-gold p-7"><h3 class="font-head font-bold text-xl text-navy mb-2">Mission</h3><p class="text-slate2">To execute impactful evangelistic outreaches and provide structured, Word-based discipleship that builds lasting spiritual maturity.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOUNDER: replace the placeholder block with <img src="portrait.jpg" alt="Apostle Dotun Osuntola" class="..."> -->
+<section id="founder" class="sec bg-white">
+  <div class="wrap grid md:grid-cols-[2fr_3fr] gap-12 items-center">
+    <div role="img" aria-label="Portrait placeholder" class="w-full max-w-sm mx-auto aspect-[4/5] rounded-t-full bg-navy border-b-8 border-gold flex flex-col items-center justify-end overflow-hidden">
+      <p class="text-gray-300 text-sm mb-4">Founder portrait goes here</p>
+      <div class="w-28 h-28 rounded-full bg-gold/70"></div><div class="w-56 h-32 rounded-t-full bg-gold/70 mt-3"></div>
+    </div>
+    <div>
+      <p class="text-sm font-semibold text-slate2 mb-2">MEET THE FOUNDER</p>
+      <h2 class="h2">Apostle Dotun Osuntola</h2>
+      <p class="italic text-slate2 mt-1 mb-5">Founder &amp; Apostolic Lead, RBCN</p>
+      <!-- Full biography goes here -->
+      <p class="leading-relaxed">Apostle Dotun Osuntola is the visionary founder of Righteous Branch Christian Network (RBCN). With a deep burden for soul-winning and a strong teaching grace for spiritual maturity, he is dedicated to reaching the lost through strategic outreaches and raising men who are firmly rooted in Christ and equipped for kingdom impact.</p>
+      <blockquote class="mt-7 border-l-4 border-gold pl-5 font-head text-xl text-navy">“Our mandate is clear: go out to reach the lost, and stay faithful to raise men into the fullness of Christ.”</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- SERMONS (edit the list in the script) -->
+<section id="sermons" class="sec"><div class="wrap">
+  <h2 class="h2 mb-10">Sermons &amp; Teachings</h2>
+  <div id="sermon-cards" class="grid md:grid-cols-3 gap-6"></div>
+  <p id="sermon-note" role="status" class="mt-4 text-slate2"></p>
+</div></section>
+
+<!-- EVENTS (edit the list in the script) -->
+<section id="events" class="sec bg-white"><div class="wrap">
+  <h2 class="h2 mb-10">Upcoming Outreaches &amp; Events</h2>
+  <div id="event-cards" class="grid md:grid-cols-3 gap-6"></div>
+</div></section>
+
+<!-- GIVE -->
+<section id="give" class="sec bg-navy text-white border-y-4 border-gold"><div class="wrap grid lg:grid-cols-2 gap-12 items-center">
+  <div>
+    <h2 class="font-head font-bold text-3xl md:text-4xl">Partner With Us to Reach the Lost &amp; Raise Men.</h2>
+    <ul class="mt-8 space-y-5">
+      <li class="border-l-2 border-gold pl-4"><b class="text-gold">Outreach &amp; Missions</b><br>Evangelism, welfare and mission trips.</li>
+      <li class="border-l-2 border-gold pl-4"><b class="text-gold">Discipleship Resources</b><br>Study materials, books and mentoring.</li>
+      <li class="border-l-2 border-gold pl-4"><b class="text-gold">General Support</b><br>The day-to-day work of the ministry.</li>
+    </ul>
+  </div>
+  <!-- BANK DETAILS: replace these placeholders -->
+  <div class="bg-white text-ink rounded-sm p-7">
+    <h3 class="font-head font-bold text-xl text-navy mb-4">Bank Transfer</h3>
+    <p class="text-slate2">Bank: <b class="text-ink">[Bank Name]</b></p>
+    <p class="text-slate2">Account name: <b class="text-ink">[Account Name]</b></p>
+    <p id="account" class="text-3xl font-semibold tracking-wider my-4">0000000000</p>
+    <div class="relative inline-block">
+      <button id="copy" type="button" class="btn gold">Copy Account Number</button>
+      <span id="tip" role="status" class="absolute -top-9 left-1/2 -translate-x-1/2 bg-navy text-white text-sm px-3 py-1 rounded whitespace-nowrap opacity-0 transition pointer-events-none"></span>
+    </div>
+  </div>
+</div></section>
+
+<!-- CONNECT -->
+<section id="connect" class="sec"><div class="wrap grid lg:grid-cols-[2fr_3fr] gap-12">
+  <div>
+    <h2 class="h2 mb-5">Connect &amp; Prayer Requests</h2>
+    <p class="text-slate2 mb-6">We would love to hear from you and pray with you.</p>
+    <p>Email: <a class="underline" href="mailto:hello@example.org">hello@example.org</a></p>
+    <p>Phone / WhatsApp: +000 000 000 0000</p>
+    <p>Location: [Address, City, Country]</p>
+    <div class="socials flex gap-3 mt-6"></div>
+  </div>
+  <form id="form" class="grid sm:grid-cols-2 gap-4">
+    <label class="text-sm">Name<input name="name" required autocomplete="name" class="field mt-1"></label>
+    <label class="text-sm">Email<input name="email" type="email" required autocomplete="email" class="field mt-1"></label>
+    <label class="text-sm">Phone<input name="phone" type="tel" autocomplete="tel" class="field mt-1"></label>
+    <label class="text-sm">Purpose<select id="purpose" name="purpose" required class="field mt-1">
+      <option value="">Choose one</option><option>First-Time Visitor</option><option>Join Discipleship</option><option>Volunteer for Outreach</option><option>Prayer Request</option><option>Partnership</option></select></label>
+    <label class="text-sm sm:col-span-2">Message<textarea id="message" name="message" rows="5" required class="field mt-1"></textarea></label>
+    <label class="sm:col-span-2 flex gap-2 items-center text-sm"><input type="checkbox" name="confidential" class="w-4 h-4 accent-[#0F1F3D]">Keep my prayer request confidential</label>
+    <button class="btn gold sm:col-span-2">Submit</button>
+  </form>
+</div></section>
+</main>
+
+<footer class="bg-navy text-gray-300 py-12 text-sm"><div class="wrap grid md:grid-cols-3 gap-8">
+  <div><p class="font-head text-2xl text-gold">RBCN</p><p>Righteous Branch Christian Network</p><p class="italic mt-2">Reaching the Lost. Raising Men.</p></div>
+  <nav aria-label="Footer" class="grid grid-cols-2 gap-2 content-start"><a href="#home">Home</a><a href="#mandate">Mandate</a><a href="#founder">Founder</a><a href="#sermons">Sermons</a><a href="#events">Events</a><a href="#connect">Connect</a></nav>
+  <div class="socials flex gap-3 items-start"></div>
+  <p class="md:col-span-3 border-t border-white/20 pt-6">© 2026 Righteous Branch Christian Network. All rights reserved.</p>
+</div></footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const img = id => `https://images.unsplash.com/${id}?w=900&q=75`;
+
+// Dual mandate cards: [title, photo, copy, button, link, form purpose]
+$('#mandate-cards').innerHTML = [
+ ['Reaching the Lost (Outreaches)','photo-1488521787991-ed7bbaae773c','We are passionate about taking the Gospel beyond the four walls—reaching communities, campuses, and unreached spaces through evangelism, welfare, and life-transforming missions.','Explore Outreaches','#events',''],
+ ['Raising Men (Discipleship)','photo-1504052434569-70ad5836ab65','Salvation is the beginning of a journey. Through structured teaching, close mentoring, and small-group fellowship, we build mature believers equipped to lead and make disciples.','Join a Discipleship Track','#connect','Join Discipleship']
+].map(([t,p,c,b,l,u]) => `<article class="reveal flex flex-col bg-ivory shadow-sm hover:shadow-xl transition">
+  <div class="h-56 bg-navy bg-cover bg-center flex items-end p-6" style="background-image:linear-gradient(transparent,rgba(15,31,61,.92)),url('${img(p)}')"><h3 class="font-head font-bold text-2xl text-white">${t}</h3></div>
+  <div class="p-6 flex-1 flex flex-col items-start"><p class="mb-6 flex-1">${c}</p><a class="btn line" href="${l}" data-purpose="${u}">${b}</a></div></article>`).join('');
+
+// Sermons: [title, category, date, media link ('' until ready)]
+$('#sermon-cards').innerHTML = [
+ ['The Heart for the Harvest','Outreach','December 13, 2026',''],
+ ['Rooted and Built Up in Him','Discipleship','December 6, 2026',''],
+ ['Go and Make Disciples','Discipleship','November 29, 2026','']
+].map(([t,c,d,l]) => `<article class="reveal bg-white border-t-4 border-gold p-6 shadow-sm hover:shadow-lg transition">
+  <span class="text-xs font-semibold bg-navy text-white px-3 py-1 rounded-full">${c}</span>
+  <h3 class="font-head font-bold text-xl text-navy mt-5 mb-2">${t}</h3>
+  <p class="text-sm text-slate2 mb-5">Apostle Dotun Osuntola<br>${d}</p>
+  <a class="btn line" href="${l || '#sermons'}" ${l ? '' : 'data-soon'}>Watch / Listen</a></article>`).join('');
+
+// Events: [day, month + year, title, location]
+$('#event-cards').innerHTML = [
+ ['23','Jan 2027','Community Gospel Outreach','[Community venue, City]'],
+ ['13','Feb 2027','RBCN Discipleship Cohort','[Meeting venue / Online]'],
+ ['19','Jun 2027','Annual Apostolic Conference','[Conference venue, City]']
+].map(([d,m,t,l]) => `<article class="reveal flex flex-col items-start bg-ivory p-6 hover:shadow-lg transition">
+  <p class="bg-navy text-white px-4 py-2 text-center text-sm"><b class="block text-3xl text-gold">${d}</b>${m}</p>
+  <h3 class="font-head font-bold text-xl text-navy mt-5">${t}</h3><p class="text-slate2 text-sm mt-1 mb-5 flex-1">${l}</p>
+  <a class="btn gold" href="#connect" data-event="${t}" data-purpose="${t.includes('Cohort') ? 'Join Discipleship' : 'Volunteer for Outreach'}">Register / Volunteer</a></article>`).join('');
+
+// Social links: replace '#' with your profile URLs
+document.querySelectorAll('.socials').forEach(el => el.innerHTML = [['Facebook','f'],['Instagram','ig'],['YouTube','▶'],['WhatsApp','wa']]
+ .map(([n,i]) => `<a href="#" aria-label="${n}" title="${n}" class="w-10 h-10 grid place-items-center rounded-full border border-gold font-semibold hover:bg-gold hover:text-navy transition">${i}</a>`).join(''));
+
+// Mobile menu
+const menu = $('#menu'), toggle = $('#toggle');
+function setMenu(open){ menu.classList.toggle('hidden', !open); menu.classList.toggle('flex', open); toggle.setAttribute('aria-expanded', open); toggle.textContent = open ? '✕' : '☰'; }
+toggle.onclick = () => setMenu(toggle.getAttribute('aria-expanded') !== 'true');
+menu.onclick = e => { if (e.target.closest('a')) setMenu(false); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// Buttons that pre-fill the form, and sermon placeholders
+document.addEventListener('click', e => {
+  const a = e.target.closest('a'); if (!a) return;
+  if (a.dataset.purpose) $('#purpose').value = a.dataset.purpose;
+  if (a.dataset.event) $('#message').value = `I would like to register / volunteer for: ${a.dataset.event}.`;
+  if ('soon' in a.dataset) { e.preventDefault(); $('#sermon-note').textContent = 'This recording is coming soon.'; }
+});
+
+// Copy account number
+$('#copy').onclick = async () => {
+  const text = $('#account').textContent.trim(), tip = $('#tip');
+  try { await navigator.clipboard.writeText(text); tip.textContent = 'Copied!'; }
+  catch { getSelection().selectAllChildren($('#account')); tip.textContent = document.execCommand('copy') ? 'Copied!' : 'Press and hold to copy'; }
+  tip.style.opacity = 1; setTimeout(() => tip.style.opacity = 0, 2000);
+};
+
+// Contact form
+// DEMO ONLY: nothing is sent. Connect a form service or your server here, then confirm after it succeeds.
+$('#form').onsubmit = e => {
+  e.preventDefault();
+  alert('Thank you. This is a preview form, so your message has not been sent yet. Please email hello@example.org.');
+  e.target.reset();
+};
+
+// Scroll reveal
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.remove('wait'); io.unobserve(x.target); } }));
+  document.querySelectorAll('.reveal').forEach(el => { el.classList.add('wait'); io.observe(el); });
+}
+</script>
+</body>
+</html>
