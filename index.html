@@ -188,9 +188,11 @@ $('#sermon-cards').innerHTML = [
 
 // Events: [day, month + year, title, location]
 $('#event-cards').innerHTML = [
- ['23','Jan 2027','Community Gospel Outreach','[Community venue, City]'],
- ['13','Feb 2027','RBCN Discipleship Cohort','[Meeting venue / Online]'],
- ['19','Jun 2027','Annual Apostolic Conference','[Conference venue, City]']
+ ['MAR','Every Year','Jubilee Night','Annual Program - Every March'],
+ ['MID','Year','Retreat & Festival of Hymns','Mid-Year Retreat and Hymn Festival'],
+ ['ALL','Year Round','Market Crusade','Taking the Gospel to the Marketplaces'],
+ ['ALL','Year Round','Village Crusade','Reaching Villages with the Gospel'],
+ ['ALL','Year Round','City Crusade','City-Wide Gospel Crusade']
 ].map(([d,m,t,l]) => `<article class="reveal flex flex-col items-start bg-ivory p-6 hover:shadow-lg transition">
   <p class="bg-navy text-white px-4 py-2 text-center text-sm"><b class="block text-3xl text-gold">${d}</b>${m}</p>
   <h3 class="font-head font-bold text-xl text-navy mt-5">${t}</h3><p class="text-slate2 text-sm mt-1 mb-5 flex-1">${l}</p>
